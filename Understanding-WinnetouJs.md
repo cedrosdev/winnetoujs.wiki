@@ -1,0 +1,5 @@
+The winnetou.js library arose from the need to reuse html components repeatedly within a web application, keeping syntax within classes that could be called at any time within the javascript code. However, it has evolved and today it not only solves the component problem but takes care of the entire process of creating and expanding a web application. With the now called WinnetouJs you can create a dynamic routing system within your application, you can control color themes, make translated versions, use svg icons in a light and dynamic way, control the state of your application and, after all, generate a single obfuscated and minified bundle, ready for production, without worrying about the webpack, as it is already configured together with WinnetouJs.
+
+So let's roll up our sleeves and fall into WinnetouJs!
+
+## WBR, the Winnetou Wizard
