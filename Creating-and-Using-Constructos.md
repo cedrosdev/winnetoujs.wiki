@@ -219,3 +219,39 @@ window["remove"] = () => {
 
 
 ```
+
+## Lazy Loading
+
+This pattern design serves to avoid having to load your entire application on the client's machine at once, increasing the loading speed and improving the user experience.
+
+```javascript
+
+/**
+ * lazyApp.js
+ * Demonstrates how the WinnetouJs lazy constructos works in real world.
+ *
+ * winnetoujs.org
+ */
+
+import { Winnetou } from "../node_modules/winnetoujs/src/winnetou.js";
+import { h1, button } from "./constructos/componentsTest.js";
+
+// @ts-ignore
+window.Winnetou = Winnetou;
+// @ts-ignore
+window.loadModule = loadModule;
+
+h1({ text: "lazyApp.js" }).create("#app");
+button({ action: "loadModule()", text: "Load Module" }).create(
+  "#app"
+);
+
+async function loadModule() {
+  let lazies = await import("./constructos/lazy.js");
+  lazies
+    .lazyDiv({ texto: "Hello, I'm a lazy constructo" })
+    .create("#app");
+}
+
+
+```
