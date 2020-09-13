@@ -42,9 +42,9 @@
 
 - [Manipulating Color Themes](https://github.com/cedrosdev/winnetoujs/wiki/Manipulating-Color-Themes)
 
-- [Wise use of SVG icons]()
+- [Wise Use of SVG Icons](https://github.com/cedrosdev/winnetoujs/wiki/Wise-Use-of-SVG-Icons)
 
-- [Keep Updated with Watchers]()
+- [Keep Updated with Watchers](https://github.com/cedrosdev/winnetoujs/wiki/Keep-updated-with-watchers)
 
 ### Extras
 
