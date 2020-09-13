@@ -93,6 +93,16 @@ let myDiv = div({ text: "Hello World!" }).create("#app",{
 
 ```
 
+Sometime the returning vanilla code is necessary to us, just use `constructoString()'
+
+```javascript
+h1({
+  text: `${icons_star({
+    class: "smallIcon",
+  }).constructoString()} iconsApp.js`,
+}).create("#app");
+```
+
 ## Deeper examples
 
 ```html
