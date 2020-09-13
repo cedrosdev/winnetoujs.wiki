@@ -26,6 +26,8 @@
 
 - [Sass Built-In Transpiler]()
 
+- [Useful Jsdoc Syntax]()
+
 - [Win-SlideScreen Official Module]()
 
 - [Win-Animate Official Module]()
