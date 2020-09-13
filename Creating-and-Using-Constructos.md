@@ -22,8 +22,11 @@ node wbr
 ```
 At this moment the wbr interface will be loaded in the terminal and will show if an error has occurred, otherwise it will compile our first Constructo and show the success message on the screen. At this time, our watchers will also be running and any changes made to base.html will be automatically compiled while the wbr is open in the terminal.
 
+WBR will create our constructo js class inside the constructosOut defined in win.config.js.
+
 
 ```javascript
+// relative path is because or app.js is inside of "./js"
 import { div } from "./constructos/base.js";
 div({ text: "Hello World!" }).create("#app");
 ```
@@ -58,4 +61,20 @@ The index.html will look like this:
     <script type="module" src="./js/app.js"></script>
   </body>
 </html>
-``
+```
+
+## Create options
+The create method can take two parameters, clear and reverse.
+Use clear to clear the output before inserting the construct and reverse to print the construct at the beginning of the component and not at the end.
+```javascript
+
+// to clear output
+div({ text: "Hello World!" }).create("#app",{
+    clear:true
+});
+
+// to prepend
+div({ text: "Hello World!" }).create("#app",{
+    reverse:true
+});
+```
