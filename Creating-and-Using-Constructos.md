@@ -78,3 +78,144 @@ div({ text: "Hello World!" }).create("#app",{
     reverse:true
 });
 ```
+
+## Returns
+
+Constructo class returns a list of self ids to posterior reference. To get this set a variable to the constructo to handle behaviors.
+
+```javascript
+
+let myDiv = div({ text: "Hello World!" }).create("#app",{
+    reverse:true
+});
+
+// now myDiv.ids.div holds the relative constructo's id
+
+```
+
+## Deeper examples
+
+```html
+
+<winnetou>
+  <h1 id="[[h1]]">{{text}}</h1>
+</winnetou>
+
+<winnetou>
+  <div id="[[div]]" class="simpleDiv">
+    {{text}}
+  </div>
+</winnetou>
+
+<winnetou>
+  <button id="[[button]]" onclick="{{action}}">
+    {{text}}
+  </button>
+</winnetou>
+
+<winnetou>
+  <div id="[[card]]">
+    <h2>{{name}}</h2>
+    <h3>{{status}}</h3>
+    <p id="[[post]]"></p>
+  </div>
+</winnetou>
+
+<winnetou description="Basic input for tests">
+  <form id="[[form]]">
+    <input type="text" id="[[input]]" />
+  </form>
+</winnetou>
+
+<winnetou>
+  <div id="[[hiddenDiv]]" style="display: none">
+    {{text}}
+  </div>
+</winnetou>
+
+```
+
+```javascript
+
+/**
+ * constructosApp.js
+ * Demonstrates how the WinnetouJs constructo method works in real world.
+ *
+ * winnetoujs.org
+ */
+
+import { Winnetou } from "../node_modules/winnetoujs/src/winnetou.js";
+import {
+  h1,
+  button,
+  card,
+  div,
+} from "./constructos/componentsTest.js";
+// @ts-ignore
+window.Winnetou = Winnetou;
+// @ts-ignore
+window.add = add;
+
+h1({ text: "constructosApp.js" }).create("#app");
+
+button({
+  action: "add()",
+  text: "Add status",
+}).create("#app");
+
+// second id creation
+let card_ = card({
+  name: "John Stuart",
+  status: "Happy today!",
+}).create("#app");
+
+for (let c = 0; c < 10; c++) {
+  div({ text: "Post number " + c }).create(
+    card_.ids.post
+  );
+}
+
+// reverse
+div({ text: "I'm the reverse one!" }).create(
+  card_.ids.post,
+  {
+    reverse: true,
+  }
+);
+
+//clear
+let card2_ = card({
+  name: "John Stuart 2",
+  status: "Happy today!",
+}).create("#app");
+
+div({ text: "I'll not display" }).create(
+  card2_.ids.post
+);
+div({ text: "I clear the mess" }).create(
+  card2_.ids.post,
+  {
+    clear: true,
+  }
+);
+let divDisplay = div({
+  text: "I'll display",
+}).create(card2_.ids.post);
+button({
+  action: "remove()",
+  text: "Remove",
+}).create("#app");
+
+function add() {
+  let status = prompt("How are you today?");
+  div({ text: status }).create(card_.ids.post);
+}
+
+window["remove"] = () => {
+  // Winnetou.destroy(divDisplay.ids.div);
+  // same effect
+  Winnetou.select(divDisplay.ids.div).remove();
+};
+
+
+```
