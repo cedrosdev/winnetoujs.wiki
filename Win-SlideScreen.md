@@ -11,6 +11,7 @@ npm i win-slidescreen;
 
 node wbr;
 ```
+## Importing
 
 Once installed and compiled, you must import it.
 
@@ -26,6 +27,8 @@ Note that the functions are imported directly from node_modules and the construc
 
 The slidescreen is composed of a parent container that houses all the child screens.
 
+## Create
+
 To create the parent container, use the slidescreen() function.
 
 ```javascript
@@ -38,12 +41,15 @@ Now create the daughter screens that will house the content of the app.
   profilePage = screen().create(container.ids.slideScreen);
   menuPage = screen().create(container.ids.slideScreen);
 ```
+## Make
 
 And then make the magic happen with the `make()` function.
 
 ```javascript
 make(container.ids.slideScreen, "#app");
 ```
+
+## Sass
 
 However, before we see everything working, there is still a step to go, we need to edit our sass to import the sass from win-slidescreen.
 
