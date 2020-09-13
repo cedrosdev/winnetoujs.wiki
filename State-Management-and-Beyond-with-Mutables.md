@@ -27,4 +27,62 @@ function notPersistent() {
 }
 ```
 
+## GetMutable
+
+```javascript
+
+let user = Winnetou.getMutable("user");
+console.log(user);
+
+```
+
+GetMutable gets the mutable value.
+
+# Constructos State Management
+
+Constructs can use mutables in their elements to render information. Any construct that uses a mutable will be repainted when the mutable is changed.
+
+To make a construct use a mutable, pass an object with the mutable parameter to the element.
+
+```javascript
+Winnetou.setMutable("user", "Guest");
+div({ text: { mutable: "user" } }).create("#app"); 
+// div is shown "Guest"
+```
+
+Now if we use setMutable to change the mutable user our div will change its value automatically.
+
+```javascript
+Winnetou.setMutable("user", "StarLord");
+// now div id shown "StarLord"
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
