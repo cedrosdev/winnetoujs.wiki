@@ -71,9 +71,11 @@ anim("div-win-2", "headShake");
 ## Thanks to
 
 [Animate.css](https://github.com/animate-css/animate.css) 
+
 - Daniel Eden
 - Elton Mesquita
 - Waren Gonzaga
+
 for their incredible work.
 
 
