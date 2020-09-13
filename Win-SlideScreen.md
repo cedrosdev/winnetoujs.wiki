@@ -49,6 +49,14 @@ And then make the magic happen with the `make()` function.
 make(container.ids.slideScreen, "#app");
 ```
 
+## Scroll
+
+To scroll between pages, use `scroll()`
+
+```javascript
+scroll(profilePage.ids.screen);
+```
+
 ## Sass
 
 However, before we see everything working, there is still a step to go, we need to edit our sass to import the sass from win-slidescreen.
