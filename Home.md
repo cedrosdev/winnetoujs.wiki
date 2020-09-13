@@ -1,27 +1,27 @@
-# Summary
+## Summary
 
-## Understanding Winnetou
+- [Understanding Winnetou]()
 
-## Creating and Using Constructos
+- [Creating and Using Constructos]()
 
-### Constructos Lazy-load 
+    * [Constructos Lazy-load]()
 
-## State Management and Beyond with Mutables
+- [State Management and Beyond with Mutables]()
 
-## Select DOM Manipulation and Handlers
+- [Select DOM Manipulation and Handlers]()
 
-## Winnetou Router
+- [Winnetou Router]()
 
-## Automatic App Translations
+- [Automatic App Translations]()
 
-## Manipulating Color Themes
+- [Manipulating Color Themes]()
 
-## Wise use of SVG icons
+- [Wise use of SVG icons]()
 
-Extras
+### Extras
 
-## Win-SlideScreen Official Module
-## Win-Animate Official Module
+- [Win-SlideScreen Official Module]()
+- [Win-Animate Official Module]()
 
 
 
