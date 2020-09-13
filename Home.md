@@ -22,9 +22,21 @@
 
 
 
-- [Select DOM Manipulation and Handlers]()
+- [Select DOM Manipulation and Handlers](https://github.com/cedrosdev/winnetoujs/wiki/Select-DOM-Manipulation-and-Handlers)
 
-- [Winnetou Router]()
+   * [Child Methods List](https://github.com/cedrosdev/winnetoujs/wiki/Select-DOM-Manipulation-and-Handlers#child-methods-list)
+
+   * [Event Handler](https://github.com/cedrosdev/winnetoujs/wiki/Select-DOM-Manipulation-and-Handlers#event-handler)
+
+- [Winnetou Router](https://github.com/cedrosdev/winnetoujs/wiki/Winnetou-Router)
+
+    * [createRoutes](https://github.com/cedrosdev/winnetoujs/wiki/Winnetou-Router#createroutes)
+    
+    * [Winnetou.navigate()](https://github.com/cedrosdev/winnetoujs/wiki/Winnetou-Router#createroutes)
+
+    * [Winnetou.pass()](https://github.com/cedrosdev/winnetoujs/wiki/Winnetou-Router#winnetoupass)
+
+    * [Using URL parameters](https://github.com/cedrosdev/winnetoujs/wiki/Winnetou-Router#using-url-parameters)
 
 - [Automatic App Translations]()
 
