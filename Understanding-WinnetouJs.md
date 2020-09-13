@@ -4,7 +4,7 @@ So let's roll up our sleeves and fall into WinnetouJs!
 
 ## WBR, the Winnetou Wizard
 
-WBR is responsible for all the magic behind WinnetouJs and means "WinBundleRelease". It is nothing more than a js file that must be interpreted by the node in order to collect our html constructs and translate them into javascript classes usable in our code. However, WBR does much more than that, it is also responsible for watchers, who are waiting for any changes in the html of the constructs to update the classes instantly so that the changes reflect in our code and are ready for use. He is also responsible for transpiling SASS to CSS and generating bundlers, both javascript and CSS.
+WBR is responsible for all the magic behind WinnetouJs and means "WinBundleRelease". It is nothing more than a js file that must be interpreted by the node in order to collect our html Constructos and translate them into javascript classes usable in our code. However, WBR does much more than that, it is also responsible for watchers, who are waiting for any changes in the html of the Constructos to update the classes instantly so that the changes reflect in our code and are ready for use. He is also responsible for transpiling SASS to CSS and generating bundlers, both javascript and CSS.
 
 ## Google Chrome Module Support
 Modern browsers allow the import of js files as modules, so that we can create our application without the need to compile each change to see the result. In theory you could even use it that way in production, but we always encourage compilation as the final result will load faster on the client's machine.
