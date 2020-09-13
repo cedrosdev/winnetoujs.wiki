@@ -1,0 +1,96 @@
+The route system is already embedded in WinnetouJs and is responsible for creating dynamic routes on the frontend and making accessible the return of the physical button of the smartphones and returns of the browsers.
+
+To use the first thing to do is define the routes in the createRoutes method.
+
+## createRoutes
+
+Routes receive functions that are called when the route is accessed by Winnetou.navigate().
+
+```javascript
+Winnetou.createRoutes(
+  {
+    "/": render,
+    "/profile": myProfile,
+    "/profile/:user": user => profile(user),
+    "/profile/:user/:session": (user, session) =>
+      profileSession(user, session),
+    "/404": notFound,
+    "/:session": session => page(session),
+    menu,
+    preferences,
+  },
+  {
+    onBack: () => {
+      console.log(
+        "This will be triggered when user press back button"
+      );
+    },
+    onGo: () => {
+      console.log(
+        "This will be triggered when user go to a route"
+      );
+    },
+  }
+);
+```
+
+## Winnetou.navigate()
+
+It is responsible for accessing the route function and changing the browser URL.
+
+```javascript
+
+Winnetou.navigate("/profile/John");
+
+```
+
+## Winnetou.pass()
+
+Sometimes we want to set up a screen or a menu but we don't want to change the url, but we want to be able to return with the click of the physical button, for that we have to use the pass();
+
+
+```javascript
+
+Winnetou.pass("menu");
+
+```
+
+## Using URL parameters
+
+Winnetou router supports multiple route parameters in the url, just configure them correctly in the create routes and pass the parameters to the function.
+
+```javascript
+// configure the route and pass the parameters to the function
+ "/profile/:user/:session": (user, session) =>
+      profileSession(user, session)
+
+// call winnetou navigate properly
+Winnetou.navigate("/profile/John/friends")
+
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
