@@ -57,6 +57,7 @@ Winnetou.setMutable("user", "StarLord");
 // now div id shown "StarLord"
 ```
 
+Now let's see how WinnetouJs handles DOM with Select method. Let's move on.
 
 
 
