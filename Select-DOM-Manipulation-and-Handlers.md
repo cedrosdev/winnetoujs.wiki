@@ -79,3 +79,116 @@ Winnetou.select(myDiv3.ids.div).show();
 - getAttr(attr) - get attr value
 - isChecked() - return true if is checked
 - getFile() - get file info 
+
+## Event Handler
+
+WinnetouJs brings a solution in event handler so that you do not worry about the scope of the event, that is, you can create a construct after you have declared the event handler, which will still be assigned correctly. It also prevents the same event from being assigned twice, testing the past function to make sure it has not already been assigned.
+
+```javascript
+Winnetou.on("change", myForm.ids.input, e => {
+  let val = Winnetou.select(e).getVal();
+  Winnetou.setMutable("inputForm", val);
+});
+```
+The function's return will be the triggered element. You can pass it directly to a select or retrieve your id using `e.id`.
+
+WinnetouJs also brings a solution for touchscreen devices, changing the click through the touchstart.
+
+```javascript
+Winnetou.click(h1_.ids.h1, e => {
+  div({ text: e.id }).create("#app");
+});
+```
+
+### Complex example
+
+```javascript
+/**
+ * selectApp.js
+ * Demonstrates how the WinnetouJs select methods works in real world.
+ *
+ * winnetoujs.org
+ */
+
+import { Winnetou } from "../node_modules/winnetoujs/src/winnetou.js";
+import {
+  h1,
+  button,
+  card,
+  div,
+  form,
+} from "./constructos/componentsTest.js";
+// @ts-ignore
+window.Winnetou = Winnetou;
+
+h1({ text: "selectApp.js" }).create("#app");
+
+let div_ = div({ text: "I'm a div." }).create("#app");
+
+/**
+ * The callback will return de action target
+ * The id can be accessed by e.id
+ * and the select method can be used
+ * just passing e as parameter.
+ */
+
+Winnetou.on("click", ".simpleDiv", e => {
+  console.log(e.id);
+  Winnetou.select(e).css("backgroundColor", "black");
+});
+
+div({ text: "Another DIV" }).create("#app");
+
+let h1_ = h1({ text: "onclick h1" }).create("#app");
+
+Winnetou.select(".simpleDiv")
+  .css("backgroundColor", "red")
+  .css("color", "white")
+  .css("padding", "20px")
+  .css("margin", "20px")
+  .css("fontSize", "20px");
+
+/**
+ * Event handler with duplicated callbacks will be ignored
+ * so this function below will be triggered only once
+ */
+
+Winnetou.on("click", ".simpleDiv", e => {
+  console.log("I'm the second handler.", e.id);
+});
+Winnetou.on("click", ".simpleDiv", e => {
+  console.log("I'm the second handler.", e.id);
+});
+
+/**
+ * Winnetou click determine if client device is touch
+ * and sets click handler to touchstart,
+ * fallbacks to ordinary click
+ */
+Winnetou.click(h1_.ids.h1, e => {
+  div({ text: e.id }).create("#app");
+});
+
+
+div({ text: "Change handler, press tab to see" }).create("#app");
+let myForm = form().create("#app");
+
+div({ text: { mutable: "inputForm" } }).create("#app");
+
+Winnetou.on("change", myForm.ids.input, e => {
+  let val = Winnetou.select(e).getVal();
+  Winnetou.setMutable("inputForm", val);
+});
+
+div({ text: "keyup handler, just write some text" }).create("#app");
+let myForm2 = form().create("#app");
+
+div({ text: { mutable: "inputForm2" } }).create("#app");
+
+Winnetou.on("keyup", myForm2.ids.input, e => {
+  let val = Winnetou.select(e).getVal();
+  console.log("val :>> ", val);
+  Winnetou.setMutable("inputForm2", val);
+});
+```
+
