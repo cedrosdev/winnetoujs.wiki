@@ -50,11 +50,13 @@
 
 - [Sass Built-In Transpiler](https://github.com/cedrosdev/winnetoujs/wiki/Sass-Built-In-Transpiler)
 
-- [Useful Jsdoc Syntax]()
+- [Useful Jsdoc Syntax](https://github.com/cedrosdev/winnetoujs/wiki/Useful-Jsdoc-Syntax)
 
-- [Win-SlideScreen Official Module]()
+- [Win-SlideScreen Official Module](https://github.com/cedrosdev/winnetoujs/wiki/Win-SlideScreen)
 
-- [Win-Animate Official Module]()
+- [Win-Animate Official Module](https://github.com/cedrosdev/winnetoujs/wiki/Win-Animate)
+
+- [Creating Plugins](https://github.com/cedrosdev/winnetoujs/wiki/Creating-Plugins)
 
 ### Compile to Production
 
