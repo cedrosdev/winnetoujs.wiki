@@ -38,9 +38,9 @@
 
     * [Using URL parameters](https://github.com/cedrosdev/winnetoujs/wiki/Winnetou-Router#using-url-parameters)
 
-- [Automatic App Translations]()
+- [Automatic App Translations](https://github.com/cedrosdev/winnetoujs/wiki/Automatic-App-Translations)
 
-- [Manipulating Color Themes]()
+- [Manipulating Color Themes](https://github.com/cedrosdev/winnetoujs/wiki/Manipulating-Color-Themes)
 
 - [Wise use of SVG icons]()
 
