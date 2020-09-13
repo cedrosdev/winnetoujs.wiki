@@ -4,11 +4,23 @@
 
 - [Understanding Winnetou](https://github.com/cedrosdev/winnetoujs/wiki/Understanding-WinnetouJs)
 
-- [Creating and Using Constructos]()
+- [Creating and Using Constructos](https://github.com/cedrosdev/winnetoujs/wiki/Creating-and-Using-Constructos)
 
-    * [Constructos Lazy-load]()
+    * [Create] (https://github.com/cedrosdev/winnetoujs/wiki/Creating-and-Using-Constructos#create-options)
 
-- [State Management and Beyond with Mutables]()
+    * [Returns] (https://github.com/cedrosdev/winnetoujs/wiki/Creating-and-Using-Constructos#returns)
+
+    * [Constructos Lazy-load](https://github.com/cedrosdev/winnetoujs/wiki/Creating-and-Using-Constructos#lazy-loading)
+
+- [State Management and Beyond with Mutables](https://github.com/cedrosdev/winnetoujs/wiki/State-Management-and-Beyond-with-Mutables)
+
+   * [setMutable](https://github.com/cedrosdev/winnetoujs/wiki/State-Management-and-Beyond-with-Mutables#setmutable)
+
+   * [getMutable](https://github.com/cedrosdev/winnetoujs/wiki/State-Management-and-Beyond-with-Mutables#getmutable)
+
+   * [Constructos State Management](https://github.com/cedrosdev/winnetoujs/wiki/State-Management-and-Beyond-with-Mutables#constructos-state-management)
+
+
 
 - [Select DOM Manipulation and Handlers]()
 
