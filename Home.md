@@ -6,9 +6,9 @@
 
 - [Creating and Using Constructos](https://github.com/cedrosdev/winnetoujs/wiki/Creating-and-Using-Constructos)
 
-    * [Create] (https://github.com/cedrosdev/winnetoujs/wiki/Creating-and-Using-Constructos#create-options)
+    * [Create](https://github.com/cedrosdev/winnetoujs/wiki/Creating-and-Using-Constructos#create-options)
 
-    * [Returns] (https://github.com/cedrosdev/winnetoujs/wiki/Creating-and-Using-Constructos#returns)
+    * [Returns](https://github.com/cedrosdev/winnetoujs/wiki/Creating-and-Using-Constructos#returns)
 
     * [Constructos Lazy-load](https://github.com/cedrosdev/winnetoujs/wiki/Creating-and-Using-Constructos#lazy-loading)
 
