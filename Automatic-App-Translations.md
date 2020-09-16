@@ -1,3 +1,11 @@
+> Migration guide from v1.1.1
+> Strings now is a default export, so update your code like below.
+
+```javascript
+import Strings from "./_strings.js";
+```
+
+
 One of WinnetouJs' most powerful tools is translate. With this method it is possible to have all the phrases, titles, texts and labels in an xml file separate from the code and with just one method we can change which xml file the application will feed on.
 
 For that we have two methods, the lang and the changeLang.
@@ -31,7 +39,7 @@ Once the defaultLang is defined in win.config.js, wbr will automatically generat
 
 ```javascript
 import { Winnetou } from "../node_modules/winnetoujs/src/winnetou.js";
-import { Strings } from "./_strings.js";
+import Strings from "./_strings.js";
 // @ts-ignore
 window.Winnetou = Winnetou;
 
@@ -60,7 +68,7 @@ Winnetou.changeLang('pt-br')
 
 import { Winnetou } from "../node_modules/winnetoujs/src/winnetou.js";
 import { button, div, h1 } from "./constructos/componentsTest.js";
-import { Strings } from "./_strings.js";
+import Strings from "./_strings.js";
 // @ts-ignore
 window.Winnetou = Winnetou;
 
