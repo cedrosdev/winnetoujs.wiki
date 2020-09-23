@@ -16,7 +16,7 @@ To begin you must define the `defaultLang` in win.config.js. The defaultLang nam
 defaultLang: "en-us",
 folderName: "/",
 ```
-## Creating a tranlation file
+## Creating a translation file
 
 A translation file is an xml file containing all the phrases that we will use in the application.
 
