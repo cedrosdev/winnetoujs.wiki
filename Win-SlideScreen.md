@@ -1,3 +1,9 @@
+> Actual version compatibility: 2.0.1
+
+> Migration guide from ^1
+
+> Now win-slidescreen uses class design pattern
+
 WinnetouJs has native integration with NodeJs modules, since WBR also scans the node_modules directories to compile its constructos. That way it is easy to create and publish constructos in npm and win-slidescreen is one of them.
 
 Made to create mobile application interfaces, win-slidescreen offers everything you need to create web applications with multiple screens, which slide on the user's screen.
@@ -16,10 +22,8 @@ node wbr;
 Once installed and compiled, you must import it.
 
 ```javascript
-import {
-  make,
-  scroll,
-} from "../node_modules/win-slidescreen/src/slideScreen.js";
+// to use in mobile version use 'SlideScreenMobile' instead. 
+import { SlideScreen } from "../node_modules/win-slidescreen/src/slideScreen.js";
 import { screen, slideScreen } from "./constructos/slideScreen.js";
 ```
 
@@ -46,7 +50,8 @@ Now create the daughter screens that will house the content of the app.
 And then make the magic happen with the `make()` function.
 
 ```javascript
-make(container.ids.slideScreen, "#app");
+// do not use query selector. Always use pure ids.
+SlideScreen.make(container.ids.slideScreen, "app");
 ```
 
 ## Scroll
@@ -54,24 +59,16 @@ make(container.ids.slideScreen, "#app");
 To scroll between pages, use `scroll()`
 
 ```javascript
-scroll(profilePage.ids.screen);
+SlideScreen.scroll(profilePage.ids.screen);
 ```
 
-## Sass
 
-However, before we see everything working, there is still a step to go, we need to edit our sass to import the sass from win-slidescreen.
-
-`./sass/styles.scss`
-```css
-@import "../node_modules/win-slidescreen/src/slideScreen.scss";
-```
 
 ## Full Code
 
 ```javascript
 import {
-  make,
-  scroll,
+  SlideScreen
 } from "../node_modules/win-slidescreen/src/slideScreen.js";
 import { screen, slideScreen } from "./constructos/slideScreen.js";
 import { content, bt } from "./constructos/welcome.js";
@@ -101,7 +98,7 @@ const render = () => {
   menuPage = screen().create(container.ids.slideScreen);
 
   // initialize the slideScreen business logic
-  make(container.ids.slideScreen, "#app");
+  SlideScreen.make(container.ids.slideScreen, "app");
 
   // add some content to the pages
   content({ text: "Main Page" }).create(mainPage.ids.screen);
@@ -128,15 +125,15 @@ const render = () => {
 render();
 
 function toPage2() {
-  scroll(profilePage.ids.screen);
+  SlideScreen.scroll(profilePage.ids.screen);
 }
 
 function toPage1() {
-  scroll(mainPage.ids.screen);
+  SlideScreen.scroll(mainPage.ids.screen);
 }
 
 function menu() {
-  scroll(menuPage.ids.screen);
+  SlideScreen.scroll(menuPage.ids.screen);
 }
 
 
