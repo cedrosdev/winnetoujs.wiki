@@ -43,3 +43,20 @@ icons_star().create("#app");
 
 ```
 
+## Dualtone Icons
+
+Place then in `icons` default folder. It's not colored.
+
+```css
+ svg {
+      width: 30px;
+      height: 30px;
+      .fa-primary {
+        fill: green;
+      }
+      .fa-secondary {
+        fill: #72c308;
+      }
+    }
+```
+
