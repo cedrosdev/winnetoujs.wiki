@@ -70,7 +70,19 @@ Winnetou.navigate("/profile/John/friends")
 
 ```
 
+## Using with OOP
 
+If you are using the OOP (Object-oriented programming) design pattern, you will need to use arrow functions in createRoutes method.
+
+```javascript
+Winnetou.createRoutes(
+  {
+    "/": () => {
+    this.render()
+    },
+  }
+)
+```
 
 
 
