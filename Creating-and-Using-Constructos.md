@@ -290,9 +290,11 @@ Winnetou.vdom() creates a virtual constructo to serve like a basis to other cons
     });
 
    // add some constructo in vdom
+   // create() now have a new parameter: vdom, that receive the vdom 
+   // sandbox instance
    let message({
       text:'hello world!'
-   }).create(this.modal.content);
+   }).create(this.modal.content,{vdom:this.vdom});
 
    // create complex vdom constructo in '#app' div.
    Winnetou.create(this.vdom, "#app");
