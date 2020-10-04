@@ -266,4 +266,37 @@ async function loadModule() {
 
 ```
 
+## Pipeline with VDOM
+
+Sometimes we need to create complex constructos, like lists, tables, panels, modals, etc, that holds other constructos within. To increase performance WinnetouJs introduces Winnetou.vdom().
+
+Winnetou.vdom() creates a virtual constructo to serve like a basis to other constructos and leave document print to later.This way we can made complex constructos functions and only after all work is done we call `create()` method to print it in document.
+
+```javascript
+
+    // create a virtual sandbox
+    this.vdom = Winnetou.vdom();
+
+    // append a constructo to sandbox
+    this.modal = modalContainer({
+      textAlign: this.position,
+      width: this.width,
+      closePosition: this.close,
+    }).create(this.vdom).ids;
+
+    // append some event handler even in vdom
+    Winnetou.click(this.modal.modalClose, e => {
+      window.history.go(-1);
+    });
+
+   // add some constructo in vdom
+   let message({
+      text:'hello world!'
+   }).create(this.modal.content);
+
+   // create complex vdom constructo in '#app' div.
+   Winnetou.create(this.vdom, "#app");
+
+```
+
 Now we can take a look into Mutables and powerup ours Constructos. Let's move on.
