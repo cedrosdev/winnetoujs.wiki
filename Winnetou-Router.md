@@ -5,8 +5,16 @@ To use the first thing to do is define the routes in the createRoutes method.
 ## createRoutes
 
 Routes receive functions that are called when the route is accessed by Winnetou.navigate().
+Be careful in use this functional paradigm because that functions needs to be global, so you need to add then to window. Just in development mode, after compile with webpack it is not need anymore.
 
 ```javascript
+// using functional paradigm
+window.render = render;
+// or
+window.myProfile = function(){
+  // do stuff
+}
+
 Winnetou.createRoutes(
   {
     "/": render,
@@ -34,6 +42,23 @@ Winnetou.createRoutes(
 );
 ```
 
+## Using with OOP
+
+If you are using the OOP (Object-oriented programming) paradigm, you will need to use arrow functions in createRoutes method. Don't forget to call method by ```()```, otherwise it throws an error.
+
+```javascript
+Winnetou.createRoutes(
+  {
+    "/": () => {
+    this.render()
+    },
+    "/profiles/:user": user => this.profile(user),
+    // pass method
+    "menu": () => this.menu() 
+  }
+)
+```
+
 ## Winnetou.navigate()
 
 It is responsible for accessing the route function and changing the browser URL.
@@ -48,10 +73,27 @@ Winnetou.navigate("/profile/John");
 
 Sometimes we want to set up a screen or a menu but we don't want to change the url, but we want to be able to return with the click of the physical button, for that we have to use the pass();
 
+The pass method also accepts parameters like navigate.
+
+The difference between pass and navigate is that navigate starts with a ```/``` and pass don't.
+
 
 ```javascript
 
+Winnetou.createRoutes(
+  {
+    "/": () => {
+    this.render()
+    },
+    "/profiles/:user": user => this.profile(user),
+    menu: () => this.menu(),
+    "userMenu/:user" : user => this.userMenu(user)
+  }
+)
+
 Winnetou.pass("menu");
+
+Winnetou.pass(`userMenu/${login}`);
 
 ```
 
@@ -70,19 +112,7 @@ Winnetou.navigate("/profile/John/friends")
 
 ```
 
-## Using with OOP
 
-If you are using the OOP (Object-oriented programming) design pattern, you will need to use arrow functions in createRoutes method.
-
-```javascript
-Winnetou.createRoutes(
-  {
-    "/": () => {
-    this.render()
-    },
-  }
-)
-```
 
 
 
