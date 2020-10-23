@@ -99,6 +99,18 @@ Winnetou.click(h1_.ids.h1, e => {
   div({ text: e.id }).create("#app");
 });
 ```
+## New in version 1.4.6
+We add a remove option to exclude child nodes from trigger event. Remove is an array of elementSelectors.
+
+```javascript
+Winnetou.click(
+      `.modalBack`,
+      e => {
+        window.history.go(-1);
+      },
+      { remove: [".modal"] }
+    );
+```
 
 ### Complex example
 
