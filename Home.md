@@ -64,6 +64,8 @@
 
 ### Design Patterns
 
+- [PDU - Principle of Data Updating](https://github.com/cedrosdev/winnetoujs/wiki/Design-Patterns#pdu---principle-of-data-updating)
+
 - [PSM - Principle of Single Mutation](https://github.com/cedrosdev/winnetoujs/wiki/Design-Patterns#psm---principle-of-single-mutation)
 
 - [PLC - Principle of Loader Constructo](https://github.com/cedrosdev/winnetoujs/wiki/Design-Patterns#plc---principle-of-loader-constructo)
