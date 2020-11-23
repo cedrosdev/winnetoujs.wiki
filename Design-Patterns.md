@@ -34,7 +34,7 @@ let var1 = "Hello World";
   }
 ```
 
-Declare var2 outside of gostInTheShell instead.
+Declare var2 outside of ghostInTheShell instead.
 
 ```javascript
 let var1 = "Hello World", var2;
