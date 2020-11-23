@@ -1,5 +1,70 @@
 There are some practices already tried by the WinnetouJs developer community and here we gather some good practices and shortcuts created by users of our framework.
 
+# PDU - Principle of data updating
+
+This principle shows us how to make our event listeners always work with the most up-to-date version of the data.
+The summary is if a variable is updated within a function and passed later to our event listener, it must be initialized outside the function.
+
+On this way, var2 will never change:
+```javascript
+let var1 = "Hello World";
+  function ghostInTheShell() {
+    Winnetou.select("#app").html("");
+
+    let test22 = teste16({ text: var1 }, { identifier: "k" }).create(
+      "#app"
+    );
+
+    let bot22 = teste16({ text: "clique aqui" }).create("#app");
+
+    Winnetou.on("click", test22.ids.teste16, ev => {
+      console.log("clique 1");
+    });
+
+    let var2 = var1;
+
+    Winnetou.on("click", test22.ids.teste16, ev => {
+      console.log(var2);
+    });
+
+    Winnetou.on("click", bot22.ids.teste16, ev => {
+      var1 = "user2";
+      ghostInTheShell();
+    });
+  }
+```
+
+Declare var2 outside of gostInTheShell instead.
+
+```javascript
+let var1 = "Hello World", var2;
+  function ghostInTheShell() {
+    Winnetou.select("#app").html("");
+
+    let test22 = teste16({ text: var1 }, { identifier: "k" }).create(
+      "#app"
+    );
+
+    let bot22 = teste16({ text: "clique aqui" }).create("#app");
+
+    Winnetou.on("click", test22.ids.teste16, ev => {
+      console.log("clique 1");
+    });
+
+    var2 = var1;
+
+    Winnetou.on("click", test22.ids.teste16, ev => {
+      console.log(var2);
+    });
+
+    Winnetou.on("click", bot22.ids.teste16, ev => {
+      var1 = "user2";
+      ghostInTheShell();
+    });
+  }
+```
+
+
 # PSM - Principle of single mutation.
 
 This pattern guides us to create two methods within our classes whenever we use the `new Class` constructor to create constructos.
@@ -69,6 +134,8 @@ this.profile = profile({
       avatar: Settings.getCoverLoader(),
       class: "loader",
     }).create('#app');
+
+this.loadData();
 
 async loadData() {
     const returnedDataProfile = new _IModalProfile(
