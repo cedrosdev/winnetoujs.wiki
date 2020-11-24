@@ -82,6 +82,8 @@ Winnetou.select(myDiv3.ids.div).show();
 
 ## Event Handler **(Deprecated in version 1.7)**
 
+> Deprecation Note: This feature will be removed in next major version, please update your code to use listen method instead.
+
 WinnetouJs brings a solution in event handler so that you do not worry about the scope of the event, that is, you can create a construct after you have declared the event handler, which will still be assigned correctly. It also prevents the same event from being assigned twice, testing the past function to make sure it has not already been assigned.
 
 ```javascript
