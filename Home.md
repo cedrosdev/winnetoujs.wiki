@@ -26,7 +26,9 @@
 
    * [Child Methods List](https://github.com/cedrosdev/winnetoujs/wiki/Select-DOM-Manipulation-and-Handlers#child-methods-list)
 
-   * [Event Handler](https://github.com/cedrosdev/winnetoujs/wiki/Select-DOM-Manipulation-and-Handlers#event-handler)
+   * [Event Handler(**Deprecated**)](https://github.com/cedrosdev/winnetoujs/wiki/Select-DOM-Manipulation-and-Handlers#event-handler)
+
+- [Listen Method Event Handler](https://github.com/cedrosdev/winnetoujs/wiki/Listen-Event-Handler)
 
 - [Winnetou Router](https://github.com/cedrosdev/winnetoujs/wiki/Winnetou-Router)
 
@@ -63,8 +65,6 @@
 - [WBR --webpack](https://github.com/cedrosdev/winnetoujs/wiki/Compile-to-Production)
 
 ### Design Patterns
-
-- [PDU - Principle of Data Updating](https://github.com/cedrosdev/winnetoujs/wiki/Design-Patterns#pdu---principle-of-data-updating)
 
 - [PSM - Principle of Single Mutation](https://github.com/cedrosdev/winnetoujs/wiki/Design-Patterns#psm---principle-of-single-mutation)
 
