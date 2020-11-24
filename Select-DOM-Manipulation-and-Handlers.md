@@ -80,7 +80,7 @@ Winnetou.select(myDiv3.ids.div).show();
 - isChecked() - return true if is checked
 - getFile() - get file info 
 
-## Event Handler
+## Event Handler **(Deprecated in version 1.7)**
 
 WinnetouJs brings a solution in event handler so that you do not worry about the scope of the event, that is, you can create a construct after you have declared the event handler, which will still be assigned correctly. It also prevents the same event from being assigned twice, testing the past function to make sure it has not already been assigned.
 
