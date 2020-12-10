@@ -1,6 +1,8 @@
 There are some practices already tried by the WinnetouJs developer community and here we gather some good practices and shortcuts created by users of our framework.
 
-# PSM - Principle of single mutation.
+# PSM - Principle of single mutation. (**deprecated**)
+
+Use [initMutable](https://github.com/cedrosdev/winnetoujs/wiki/State-Management-and-Beyond-with-Mutables#psm-native-initmutable) instead
 
 This pattern guides us to create two methods within our classes whenever we use the `new Class` constructor to create constructos.
 
