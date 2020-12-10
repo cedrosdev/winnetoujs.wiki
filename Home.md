@@ -30,6 +30,8 @@
 
 - [Listen Method Event Handler](https://github.com/cedrosdev/winnetoujs/wiki/Listen-Event-Handler)
 
+- [Winnetou Fx()](https://github.com/cedrosdev/winnetoujs/wiki/Winnetou-Fx())
+
 - [Winnetou Router](https://github.com/cedrosdev/winnetoujs/wiki/Winnetou-Router)
 
     * [createRoutes](https://github.com/cedrosdev/winnetoujs/wiki/Winnetou-Router#createroutes)
