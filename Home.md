@@ -20,6 +20,8 @@
 
    * [Constructos State Management](https://github.com/cedrosdev/winnetoujs/wiki/State-Management-and-Beyond-with-Mutables#constructos-state-management)
 
+   * [PSM Native: initMutable()](https://github.com/cedrosdev/winnetoujs/wiki/State-Management-and-Beyond-with-Mutables#psm-native-initmutable)
+
 
 
 - [Select DOM Manipulation and Handlers](https://github.com/cedrosdev/winnetoujs/wiki/Select-DOM-Manipulation-and-Handlers)
