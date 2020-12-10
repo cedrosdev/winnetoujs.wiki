@@ -59,7 +59,56 @@ Winnetou.setMutable("user", "StarLord");
 // now div id shown "StarLord"
 ```
 
-Now let's see how WinnetouJs handles DOM with Select method. Let's move on.
+# PSM Native: initMutable
+
+The initMutable method is the native result of PSM - Principle of Single Mutation.
+
+It was implemented to help us create mutables in dynamic scenarios, where each added construct has its own mutable associated, so that we can individually control this mutable as we wish.
+
+To use do follow:
+
+```javascript
+
+/**
+* Unlike setMutable, initMutable does not need the name parameter, 
+* as it will return a random name for the associated variable.
+*/
+let state = Winnetou.initMutable("offline");
+
+```
+
+Remember that initMutable will always create a mutable in `notPersistent` mode.
+
+Complete example:
+
+```javascript
+
+for (let c = 0; c < 10; c++) {
+  //
+
+  let status = Winnetou.initMutable("offline");
+
+  post(
+    {
+      likes: c,
+      message: "Sou um post" + c,
+      name: "Peterson Silva",
+      status: {
+        mutable: status,
+      },
+      action: Winnetou.fx(() => {
+        Winnetou.setMutable(status, "Online");
+      }),
+    },
+    { identifier: c }
+  ).create("#app");
+
+  // -----------------------
+}
+
+``` 
+
+
 
 
 
