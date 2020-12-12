@@ -42,7 +42,7 @@ GetMutable gets the mutable value.
 
 Constructs can use mutables in their elements to render information. Any construct that uses a mutable will be repainted when the mutable is changed.
 
-**Be aware of the fact that setMutable changes the construct id, so all event handlers associated with the element will lose their function. To avoid this, always use the "identifier" option in the constructo that will use one or more mutables.**
+**Be aware of the fact that setMutable changes the constructo id, so all event handlers associated (Winnetou.listen) with the element will lose their function. To avoid this, always use the "identifier" option in the constructo that will use one or more mutables.** In Winnetou.fx scenarios, you are not required to use a identifier anymore.
 
 To make a construct use a mutable, pass an object with the mutable parameter to the element.
 
