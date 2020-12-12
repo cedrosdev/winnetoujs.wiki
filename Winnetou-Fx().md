@@ -70,3 +70,10 @@ post(
   ).create("#app");
 ```
 
+## Stop Propagation
+
+In order to stop propagation, do follow:
+
+```javascript
+window['event'].stopPropagation()
+```
