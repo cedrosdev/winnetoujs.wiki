@@ -40,11 +40,11 @@ GetMutable gets the mutable value.
 
 # Constructos State Management
 
-Constructs can use mutables in their elements to render information. Any construct that uses a mutable will be repainted when the mutable is changed.
+Constructs can use mutables in their elements to render information. Any constructo that uses a mutable will be repainted when the mutable is changed.
 
 **Be aware of the fact that setMutable changes the constructo id, so all event handlers associated (Winnetou.listen) with the element will lose their function. To avoid this, always use the "identifier" option in the constructo that will use one or more mutables.** In Winnetou.fx scenarios, you are not required to use a identifier anymore.
 
-To make a construct use a mutable, pass an object with the mutable parameter to the element.
+To make a constructo use a mutable, pass an object with the mutable parameter to the element.
 
 ```javascript
 Winnetou.setMutable("user", "Guest");
@@ -63,7 +63,7 @@ Winnetou.setMutable("user", "StarLord");
 
 The initMutable method is the native result of PSM - Principle of Single Mutation.
 
-It was implemented to help us create mutables in dynamic scenarios, where each added construct has its own mutable associated, so that we can individually control this mutable as we wish.
+It was implemented to help us create mutables in dynamic scenarios, where each added constructo has its own mutable associated, so that we can individually control this mutable as we wish.
 
 To use do follow:
 
