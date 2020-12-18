@@ -15,3 +15,22 @@ In mobile devices, click event will be automatic replaced by "touchstart".
   });
 ```
 
+## Get attr
+
+```javascript
+  emojisListener() {
+    Winnetou.listen(
+      "click",
+      `#${this.chat.ids.emojis} span`,
+      emoji => {
+        console.log("emoji :>> ", emoji.target);
+        let val = Winnetou.select(emoji.target).getAttr("data-emoji");
+
+        Winnetou.select(this.chat.ids.input).setVal(
+          Winnetou.select(this.chat.ids.input).getVal() + " " + val
+        );
+      }
+    );
+  }
+```
+
