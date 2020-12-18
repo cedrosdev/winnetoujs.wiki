@@ -17,6 +17,8 @@ In mobile devices, click event will be automatic replaced by "touchstart".
 
 ## Get attr
 
+Use `Winnetou.select(e.target)` :
+
 ```javascript
   emojisListener() {
     Winnetou.listen(
