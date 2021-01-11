@@ -16,7 +16,18 @@ To begin you must define the `defaultLang` in win.config.js. The defaultLang nam
 defaultLang: "en-us",
 folderName: "/",
 ```
-## Creating a translation file
+
+## Creating a json translation file
+WinnetouJs now supports a json translation file format, that supports native vscode duplicated warnings.
+`./translations/en-us.json`
+```json
+{
+  "welcome": "Welcome to new Winnetou Translations.",
+  "title": "This is your title"
+}
+```
+
+## Creating a xml translation file [deprecated]
 
 A translation file is an xml file containing all the phrases that we will use in the application.
 
@@ -31,8 +42,15 @@ A translation file is an xml file containing all the phrases that we will use in
 
 ```
 
+## Winnetou.updateTranslation
 
-## Winnetou.lang()
+In order to use the new json translations format, you need to use updateTranslation method.
+
+```javascript
+Winnetou.updateTranslations(Strings).then(() => render());
+```
+
+## Winnetou.lang() [deprecated]
 Winnetou.lang () is responsible for starting our application using a translation file, since using translation files is not mandatory in a Winnetou app.
 
 Once the defaultLang is defined in win.config.js, wbr will automatically generate a file with the strings for use in the app. This file will be in "./js/_strings.js" and will contain all the translation strings.
