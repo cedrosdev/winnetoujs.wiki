@@ -79,6 +79,9 @@ Winnetou.select(myDiv3.ids.div).show();
 - getAttr(attr) - get attr value
 - isChecked() - return true if is checked
 - getFile() - get file info 
+- enable() - turn button clickable
+- disable() - turn button disabled
+
 
 ## Event Handler **(Deprecated in version 1.7)**
 
