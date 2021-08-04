@@ -36,6 +36,7 @@ export default {
   out: "./release",
   folderName: "/",
   sass: "./sass",
+  cssOut:"./release/css",
   css: "./css",
   icons: "./icons",
   coloredIcons: "./coloredIcons",
