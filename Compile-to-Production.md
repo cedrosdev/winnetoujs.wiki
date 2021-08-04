@@ -15,6 +15,31 @@ node wbr --webpack
 
 and the bundle release will be in "./release/winnetouBundle.min.js" with the source map and lazy modules too.
 
+# New in version 1.17
+
+You can set a object of entries and outs to compile multiple sources at the same time. You can use any identifier to yours e/o values.
+
+```
+export default {
+  constructosPath: "./constructos",
+  constructosOut: "./js/constructos",
+  entry: {
+    a: "./js/translateApp.js",
+    b: "./js/constructosApp.js",
+  },
+  out: {
+    a: "./release/translate",
+    b: "./release/constructos",
+  },
+  folderName: "/",
+  sass: "./sass",
+  icons: "./icons",
+  defaultLang: "en-us",
+};
+
+```
+
+
 # In Deep Projects
 If you are working with deep project folders and calls js files in up folders, add this dev dependencies to you main package.json on the project root, otherwise you may get some webpack errors:
 
